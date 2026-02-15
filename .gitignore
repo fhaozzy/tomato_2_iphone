@@ -6,3 +6,5 @@ coverage/
 .npm-cache/
 .pnpm-store/
 .corepack/
+.deploy-temp/
+.tmp/
